@@ -1,0 +1,185 @@
+/*
+    Create a game about Jerome who is a passionate music producer and loves to code.
+    You will play as Jerome and you decide whether you continue producing music, switch
+    your career as a developer, or you become The Dark Knight.
+
+    Ending 1: Music producer Ending
+    Ending 2: Developer Ending
+    Ending 3: The Dark Knight Ending
+*/
+
+import java.util.Scanner;
+import java.util.concurrent.TimeUnit;
+
+public class HelloWorld {
+    public static void main(String[] args) {
+
+        Scanner game = new Scanner(System.in);
+
+        
+        System.out.println("Your name is Jerome and you are currently in college.");
+        try {
+            TimeUnit.SECONDS.sleep(2);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("You are a freelance music producer while persuing Information Technology in college.");
+        try {
+            TimeUnit.SECONDS.sleep(4);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("You love both of this career but it is hard for you to maintain two different careers at once.\n");
+        try {
+            TimeUnit.SECONDS.sleep(5);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("*Knock Knock*");
+        try {
+            TimeUnit.SECONDS.sleep(2);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("Someone's at the door...\n");
+        try {
+            TimeUnit.SECONDS.sleep(2);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("It's Slick V and George! Your two friends from two different friend groups.\n");
+        try {
+            TimeUnit.SECONDS.sleep(3);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("Slick V: Jerome, we need you right now in the music studio.");
+        try {
+            TimeUnit.SECONDS.sleep(3);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println("George: But we need you right now to revise our capstone project.\n");
+        try {
+            TimeUnit.SECONDS.sleep(3);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+        
+        while (true) {
+
+            System.out.println("==================== Select One ====================\n");
+            try {
+                TimeUnit.SECONDS.sleep(1);
+            } catch (InterruptedException e) {
+                e.printStackTrace();
+            }
+                    
+                    System.out.println("[a] Proceed to the music studio with Slick V.");
+                    System.out.println("[b] Proceed revising your capstone project with George.\n");
+                    
+                    System.out.print("Answer [a] or [b]: ");
+                    char answer1 = game.nextLine().charAt(0);
+
+                    System.out.println("\n====================================================");
+                    
+                    if (answer1 == 'a') {
+
+                        while (true) {
+                            System.out.println("\nSo you proceed going to the music studio with Slick V.\n");
+                            try {
+                                TimeUnit.SECONDS.sleep(2);
+                            } catch (InterruptedException e) {
+                                e.printStackTrace();
+                            }
+
+                            System.out.println("==================== Select One ====================\n");
+                            try {
+                                TimeUnit.SECONDS.sleep(1);
+                            } catch (InterruptedException e) {
+                                e.printStackTrace();
+                            }
+                            
+                            System.out.println("[a] Make music for the rest of the day.");
+                            System.out.println("[b] Regret your decision, go back home and put on your Batman pajamas.\n");
+
+                            System.out.print("Answer [a] or [b]: ");
+                            char answer2 = game.nextLine().charAt(0);
+
+                            System.out.println("\n====================================================");
+
+                            if (answer2 == 'a') {
+                                System.out.println("\nMusic Producer Ending: You made music for the rest of the day while George revised your capstone project alone.");
+                                break;
+                            } else if (answer2 == 'b') {
+                                System.out.println("\nThe Dark Knight Ending: You sacrificed both of your music producing and developing career so you can sleep.");
+                                break;
+                            } else {
+                                System.out.println("\nPlease choose [a] or [b]\n");
+                                continue;
+                            }
+
+                        }
+                        
+        break;
+
+                    } 
+                        
+                    else if (answer1 == 'b') {
+                        
+                        while (true) {
+                            System.out.println("\nSo you proceed revising your capstone project with George.\n");
+                            try {
+                                TimeUnit.SECONDS.sleep(2);
+                            } catch (InterruptedException e) {
+                                e.printStackTrace();
+                            }
+
+                            System.out.println("==================== Select One ====================\n");
+                            try {
+                                TimeUnit.SECONDS.sleep(1);
+                            } catch (InterruptedException e) {
+                                e.printStackTrace();
+                            }
+                            
+                            System.out.println("[a] Focus on revising your capstone project with George.");
+                            System.out.println("[b] Regret your decision, go back home and put on your Batman pajamas.\n");
+
+                            System.out.print("Answer [a] or [b]: ");
+                            char answer3 = game.nextLine().charAt(0);
+
+                            System.out.println("\n====================================================");
+
+                            if (answer3 == 'a') {
+                                System.out.println("\nDeveloper Ending: You and George passed your capstone project!");
+                                break;
+                            } else if (answer3 == 'b') {
+                                System.out.println("\nThe Dark Knight Ending: You sacrificed both of your music producing and developing career so you can sleep.");
+                                break;
+                            } else {
+                                System.out.println("\nPlease choose [a] or [b]\n");
+                                continue;
+                            }
+                            
+                        }
+                        
+                    }
+                    
+                    else {
+                        System.out.println("\nPlease choose [a] or [b]\n");
+                        continue;
+                    }
+
+        break; 
+
+        }
+        
+    }
+}
